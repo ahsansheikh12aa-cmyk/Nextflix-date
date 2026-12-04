@@ -1,5 +1,6 @@
  {
-  "latest_version": "1.4.7",
+  "version": "1.4.7",
+  "build": 11,
   "url": "https://github.com/ahsansheikh12aa-cmyk/movie-app/releases/latest",
   "notes": "Latest build update"
 }
