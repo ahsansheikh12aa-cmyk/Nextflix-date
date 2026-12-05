@@ -1,5 +1,19 @@
 [
   {
+    "id": "summer-holidays",
+    "title": "Summer Holidays",
+    "description": "Summer Holidays (Hindi)",
+    "poster": "https://ahsansheikh12aa-cmyk.github.io/movie-files/media/summer-holidays-poster.jpg",
+    "video": "https://github.com/ahsansheikh12aa-cmyk/Nextflix-date/releases/download/B8/FilmyFly.CA.Summer.Holidays.2026.Hindi.+.Telugu.Dual.Audio.UnCut.South.Movie.HEVC.720p.ESub.mkv",
+    "category": "South Indian",
+    "year": "2026",
+    "license": "",
+    "source": "",
+    "featured": true,
+    "backdrop": "https://ahsansheikh12aa-cmyk.github.io/movie-files/media/summer-holidays-banner.jpg",
+    "runtime": "1h 52m"
+  },
+  {
     "id": "aadarsha-kutumbam-hindi",
     "title": "Aadarsha Kutumbam. Hindi",
     "description": "Aadarsha Kutumbam House No: 47 - AK 47 (2026) 🍿",
