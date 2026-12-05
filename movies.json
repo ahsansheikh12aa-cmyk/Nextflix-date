@@ -1,5 +1,20 @@
 [
   {
+    "id": "maatrubhumi",
+    "type": "movie",
+    "title": "Maatrubhumi",
+    "description": "Maatrubhumi: May War Rest in Peace (2026)",
+    "poster": "https://ahsansheikh12aa-cmyk.github.io/movie-files/media/maatrubhumi-poster.jpg",
+    "video": "https://github.com/ahsansheikh12aa-cmyk/Nextflix-date/releases/download/B13/FilmyFly.CA.Maatrubhumi.2026.Bollywood.Hindi.Movie.HQCam.480p.HEVC.mkv",
+    "category": "Bollywood",
+    "year": "2026",
+    "license": "",
+    "source": "",
+    "featured": true,
+    "backdrop": "https://ahsansheikh12aa-cmyk.github.io/movie-files/media/maatrubhumi-banner.jpg",
+    "runtime": "2h 25m"
+  },
+  {
     "id": "o-saathi-re",
     "type": "movie",
     "title": "O Saathi Re",
