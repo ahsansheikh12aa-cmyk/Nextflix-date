@@ -122,16 +122,17 @@
   {
     "id": "my-crazy-feminist-girlfriend",
     "title": "My Crazy Feminist Girlfriend",
-    "description": "My Crazy Feminist Girlfriend 2026 | Japanese Romantic Comedy Movie 🍿",
+    "description": "Mei Nagano, Taisei Kido, Junki Tozuka, Maho Nonami, Sotaro Tanaka, Hiroki Konno, Manami Higa, Yumi Aso, Asuka Saito",
     "poster": "https://ahsansheikh12aa-cmyk.github.io/movie-files/media/my-crazy-feminist-girlfriend-poster.jpg",
     "video": "https://github.com/ahsansheikh12aa-cmyk/Nextflix-date/releases/download/B9/FilmyFly.CA.My.Crazy.Feminist.Girlfriend.2026.Hindi.+.English.Dual.Audio.Hollywood.Movie.HEVC.480p.ESub.mkv",
     "category": "Japanese",
     "year": "2026",
-    "license": "",
+    "license": "My own movie",
     "source": "",
     "featured": true,
     "backdrop": "https://ahsansheikh12aa-cmyk.github.io/movie-files/media/my-crazy-feminist-girlfriend-banner.jpg",
-    "runtime": "1h 43m"
+    "runtime": "1h 43m",
+    "type": "movie"
   },
   {
     "id": "summer-holidays",
