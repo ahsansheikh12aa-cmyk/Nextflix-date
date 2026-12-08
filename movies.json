@@ -242,7 +242,7 @@
   {
     "id": "om-operation-mole",
     "title": "O.M: Operation Mole",
-    "description": "O.M: Operation Mole (2026) Movie 🍿",
+    "description": "Dhanush, Mammootty, Sai Pallavi, Sreeleela, Indrans, Naseeruddin Shah, Renu Desai, Sanjay Swaroop, B. Jayashree, Lallu Prasath, KPY Dheena, Banupriya, Chaitu Jonnalagadda, Saravana Kumar, Prasanna Ramkumar, Sentrayan, Kiran Konda",
     "poster": "https://ahsansheikh12aa-cmyk.github.io/movie-files/media/om-operation-mole-poster.jpg",
     "video": "https://github.com/ahsansheikh12aa-cmyk/movie-files/releases/download/v1/om-operation-mole.mp4",
     "category": "South Indian",
@@ -251,7 +251,8 @@
     "source": "",
     "featured": true,
     "backdrop": "https://ahsansheikh12aa-cmyk.github.io/movie-files/media/om-operation-mole-banner.jpg",
-    "runtime": "2h 55m"
+    "runtime": "2h 55m",
+    "type": "movie"
   },
   {
     "id": "the-paradise",
