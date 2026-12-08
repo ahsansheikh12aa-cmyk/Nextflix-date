@@ -227,7 +227,7 @@
   {
     "id": "the-dark-heaven",
     "title": "The Dark Heaven",
-    "description": "The Dark Heaven (2026) Movie 🍿",
+    "description": "Sidhu Sid, Tharsika, Riythvika, Vela Ramamoorthy, Nizhalgal Ravi, Jayakumar, Chaplin Balu, Maala Parvathi",
     "poster": "https://ahsansheikh12aa-cmyk.github.io/movie-files/media/the-dark-heaven-poster.jpg",
     "video": "https://github.com/ahsansheikh12aa-cmyk/movie-files/releases/download/v1/the-dark-heaven.mkv",
     "category": "South Indian",
@@ -236,7 +236,8 @@
     "source": "",
     "featured": true,
     "backdrop": "https://ahsansheikh12aa-cmyk.github.io/movie-files/media/the-dark-heaven-banner.jpg",
-    "runtime": "2h 55m"
+    "runtime": "2h 55m",
+    "type": "movie"
   },
   {
     "id": "om-operation-mole",
