@@ -257,7 +257,7 @@
   {
     "id": "the-paradise",
     "title": "The Paradise",
-    "description": "",
+    "description": "In 1980s Secunderabad, a marginalized tribe battles discrimination and fights for citizenship under an unexpected leader's guidance, challenging systemic oppression.",
     "poster": "https://ahsansheikh12aa-cmyk.github.io/movie-files/media/the-paradise-poster.jpg",
     "video": "https://github.com/ahsansheikh12aa-cmyk/movie-files/releases/download/V1/The.Paradise_1.mp4",
     "category": "South Indian",
@@ -266,6 +266,7 @@
     "source": "",
     "featured": true,
     "backdrop": "https://ahsansheikh12aa-cmyk.github.io/movie-files/media/the-paradise-banner.jpg",
-    "runtime": "2h 30m"
+    "runtime": "2h 30m",
+    "type": "movie"
   }
 ]
