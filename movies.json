@@ -1,5 +1,20 @@
 [
   {
+    "id": "lucky-man",
+    "type": "movie",
+    "title": "Lucky Man",
+    "description": "",
+    "poster": "https://ahsansheikh12aa-cmyk.github.io/movie-files/media/lucky-man-poster.jpg",
+    "video": "https://github.com/ahsansheikh12aa-cmyk/Nextflix-date/releases/download/B17/FilmyFly.CA.Lucky.Man.2023.Hindi.+.Tamil.Dual.Audio.UnCut.South.Movie.HEVC.480p.ESub.mkv",
+    "category": "South Indian",
+    "year": "",
+    "license": "",
+    "source": "",
+    "featured": true,
+    "backdrop": "https://ahsansheikh12aa-cmyk.github.io/movie-files/media/lucky-man-banner.jpg",
+    "runtime": "2h 25m"
+  },
+  {
     "id": "mookuthi-amman-2",
     "type": "movie",
     "title": "Mookuthi Amman 2",
