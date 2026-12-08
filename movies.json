@@ -107,16 +107,17 @@
   {
     "id": "eetha",
     "title": "Eetha",
-    "description": "",
+    "description": "Shraddha Kapoor, Randeep Hooda, Mohammed Zeeshan Ayyub, Siddharth Jadhav, Anant Joshi, Nana Patekar, Ulka Gupta",
     "poster": "https://ahsansheikh12aa-cmyk.github.io/movie-files/media/eetha-poster.jpg",
     "video": "https://github.com/ahsansheikh12aa-cmyk/Nextflix-date/releases/download/B10/FilmyFly.CA.Eetha.2026.Bollywood.Hindi.Movie.PreDvD.480p.HEVC.mkv",
     "category": "Bollywood",
     "year": "2026",
-    "license": "",
+    "license": "My own movie",
     "source": "",
     "featured": true,
     "backdrop": "https://ahsansheikh12aa-cmyk.github.io/movie-files/media/eetha-banner.jpg",
-    "runtime": "1h 43m"
+    "runtime": "1h 43m",
+    "type": "movie"
   },
   {
     "id": "my-crazy-feminist-girlfriend",
