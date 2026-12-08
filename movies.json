@@ -167,7 +167,7 @@
   {
     "id": "step",
     "title": "Steps",
-    "description": "",
+    "description": "Ali Wong, Amanda Seyfried, Stephanie Hsu, Nikki Glaser, Daniel Radcliffe, Young Mazino, Peter Dinklage, Bette Midler, Luis Martinez, Gwendoline Yeo, Matt Lowe, Bruce Nozick, LaNisa Renee Frederick, Chloe Kuo, Emma Jagger, Luna Hamilton, Sofia Mortera, Jordyn Weitz, Matthew Waterson, D'Arcy Carden",
     "poster": "https://ahsansheikh12aa-cmyk.github.io/movie-files/media/step-poster.jpg",
     "video": "https://github.com/ahsansheikh12aa-cmyk/Nextflix-date/releases/download/B6/FilmyFly.CA.Steps.2026.Hindi.+.English.Dual.Audio.Animated.Movie.HEVC.480p.ESub.1.mkv",
     "category": "Animation",
@@ -176,7 +176,8 @@
     "source": "",
     "featured": true,
     "backdrop": "https://ahsansheikh12aa-cmyk.github.io/movie-files/media/step-banner.jpg",
-    "runtime": "1h 46m"
+    "runtime": "1h 46m",
+    "type": "movie"
   },
   {
     "id": "ranabaali",
