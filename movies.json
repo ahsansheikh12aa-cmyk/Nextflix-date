@@ -92,16 +92,17 @@
   {
     "id": "gunmaaster-g9",
     "title": "Gunmaaster G9",
-    "description": "",
+    "description": "A man in love takes extreme measures to be with the woman he desires, facing off against a dangerous adversary",
     "poster": "https://ahsansheikh12aa-cmyk.github.io/movie-files/media/gunmaaster-g9-poster.jpg",
     "video": "https://github.com/ahsansheikh12aa-cmyk/Nextflix-date/releases/download/B11/FilmyFly.CA.Gunmaaster.G9.2026.Bollywood.Hindi.Movie.PreDvD.480p.HEVC.mkv",
     "category": "Bollywood",
     "year": "2026",
-    "license": "",
+    "license": "My own movie",
     "source": "",
     "featured": true,
     "backdrop": "https://ahsansheikh12aa-cmyk.github.io/movie-files/media/gunmaaster-g9-banner.jpg",
-    "runtime": "2h 32m"
+    "runtime": "2h 32m",
+    "type": "movie"
   },
   {
     "id": "eetha",
