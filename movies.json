@@ -137,16 +137,17 @@
   {
     "id": "summer-holidays",
     "title": "Summer Holidays",
-    "description": "Summer Holidays (Hindi)",
+    "description": "G Rohan Roy, Vasuki Anand, Ramana Bhargava, Mahesh Chintala, Harsha Vardhan, Jayasudha, Rajeev Kanakala, Harshini Koduru, Khushi Soni, Arundev Pothula",
     "poster": "https://ahsansheikh12aa-cmyk.github.io/movie-files/media/summer-holidays-poster.jpg",
     "video": "https://github.com/ahsansheikh12aa-cmyk/Nextflix-date/releases/download/B8/FilmyFly.CA.Summer.Holidays.2026.Hindi.+.Telugu.Dual.Audio.UnCut.South.Movie.HEVC.720p.ESub.mkv",
     "category": "South Indian",
     "year": "2026",
-    "license": "",
+    "license": "My own movie",
     "source": "",
     "featured": true,
     "backdrop": "https://ahsansheikh12aa-cmyk.github.io/movie-files/media/summer-holidays-banner.jpg",
-    "runtime": "1h 52m"
+    "runtime": "1h 52m",
+    "type": "movie"
   },
   {
     "id": "aadarsha-kutumbam-hindi",
