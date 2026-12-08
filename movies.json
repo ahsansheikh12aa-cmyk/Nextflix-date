@@ -23,9 +23,9 @@
     "video": "https://github.com/ahsansheikh12aa-cmyk/Nextflix-date/releases/download/B15/FilmyFly.CA.Haiku.2026.Hindi.+.Tamil.Dual.Audio.UnCut.South.Movie.HEVC.480p.ESub.mkv",
     "category": "South Indian",
     "year": "2026",
-    "license": "",
+    "license": "My own movie",
     "source": "",
-    "featured": false,
+    "featured": true,
     "backdrop": "https://ahsansheikh12aa-cmyk.github.io/movie-files/media/haiku-banner.jpg",
     "runtime": "2h 32m"
   },
