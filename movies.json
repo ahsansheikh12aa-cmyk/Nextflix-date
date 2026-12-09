@@ -1,5 +1,20 @@
 [
   {
+    "id": "colony",
+    "type": "movie",
+    "title": "Colony",
+    "description": "Gianna Jun, Koo Kyo-hwan, Ji Chang-wook, Kim Shin-rock, Shin Hyun-been, Go Soo, Lee Joong-ok, Kim Jong-tae, Hwang Jae-yeol, Lee Dam-hee, Chae Seo-eun, Kim Sung, Kim Jae-rok, Oh Kyung-hwa, Choi Gwang-il, Kim Hyeong-mook, Hong Seok-bin, Lee Hyun-kyun, Lee Kang-wook, Jeong Ae-hwa",
+    "poster": "https://ahsansheikh12aa-cmyk.github.io/movie-files/media/colony-poster.jpg",
+    "video": "https://github.com/ahsansheikh12aa-cmyk/Nextflix-date/releases/download/B19/FilmyFly.CA.Colony.2026.Hindi.+.English.Dual.Audio.Hollywood.Movie.BluRay.HEVC.480p.ESub.mkv",
+    "category": "K-Drama",
+    "year": "2026",
+    "license": "",
+    "source": "",
+    "featured": true,
+    "backdrop": "https://ahsansheikh12aa-cmyk.github.io/movie-files/media/colony-banner.jpg",
+    "runtime": "2h 2m"
+  },
+  {
     "id": "cult",
     "type": "movie",
     "title": "Cult",
