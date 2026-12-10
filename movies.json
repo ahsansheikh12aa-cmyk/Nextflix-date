@@ -1,5 +1,20 @@
 [
   {
+    "id": "street-fighter",
+    "type": "movie",
+    "title": "Street Fighter",
+    "description": "Andrew Koji, Noah Centineo, Callina Liang, David Dastmalchian, Andrew Schulz, Cody Rhodes, Mel Jarnson, Roman Reigns, Jason Momoa, Eric André, 50 Cent, Don Lee, Orville Peck, Hirooki Goto, Vidyut Jammwal, Olivier Richters, Kyle Mooney, Rayna Vallandingham, Alexander Volkanovski, Antonio Alvarez",
+    "poster": "https://ahsansheikh12aa-cmyk.github.io/movie-files/media/street-fighter-poster.jpg",
+    "video": "https://github.com/ahsansheikh12aa-cmyk/Nextflix-date/releases/download/B23/FilmyFly.CA.Street.Fighter.2026.Hindi.+.English.Dual.Audio.Hollywood.Movie.HEVC.480p.ESub.mkv",
+    "category": "Hollywood",
+    "year": "2026",
+    "license": "",
+    "source": "",
+    "featured": true,
+    "backdrop": "https://ahsansheikh12aa-cmyk.github.io/movie-files/media/street-fighter-banner.jpg",
+    "runtime": "2h 32m"
+  },
+  {
     "id": "dalimb",
     "type": "movie",
     "title": "Dalimb",
