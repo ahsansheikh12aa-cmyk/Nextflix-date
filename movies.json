@@ -1,5 +1,20 @@
 [
   {
+    "id": "dc",
+    "type": "movie",
+    "title": "DC",
+    "description": "Lokesh Kanagaraj, Wamiqa Gabbi, Sanjana Krishnamoorthy, Avinash Raghudevan, Jawahar Sakthi, Sharath Ravi, Kasthoori Raja, Thalaivasal Vijay, Pranav Teophine, Balaji Devi Prasad, Sarah Christina Black, Bigil Siva, Aadukalam Naren",
+    "poster": "https://ahsansheikh12aa-cmyk.github.io/movie-files/media/dc-poster.jpg",
+    "video": "https://github.com/ahsansheikh12aa-cmyk/Nextflix-date/releases/download/B21/FilmyFly.CA.DC.2026.Hindi.+.Tamil.Dual.Audio.UnCut.South.Movie.HEVC.480p.ESub.mkv",
+    "category": "South Indian",
+    "year": "2026",
+    "license": "",
+    "source": "",
+    "featured": true,
+    "backdrop": "https://ahsansheikh12aa-cmyk.github.io/movie-files/media/dc-banner.jpg",
+    "runtime": "2h 32m"
+  },
+  {
     "id": "moana",
     "type": "movie",
     "title": "Moana",
