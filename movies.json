@@ -1,5 +1,20 @@
 [
   {
+    "id": "bhogi",
+    "type": "movie",
+    "title": "Bhogi",
+    "description": "In the fictional village of Boggula Gutta, labourer Kammari Ganga is taken away by landlords, prompting fierce warnings about the consequences and his own rebellious response to those who wronged him.",
+    "poster": "https://ahsansheikh12aa-cmyk.github.io/movie-files/media/bhogi-poster.jpg",
+    "video": "https://github.com/ahsansheikh12aa-cmyk/Nextflix-date/releases/download/B27/FilmyFly.CA.Bhogi.2026.Hindi.+.Telugu.Dual.Audio.UnCut.South.Movie.HEVC.480p.ESub.mkv",
+    "category": "South Indian",
+    "year": "2026",
+    "license": "",
+    "source": "",
+    "featured": true,
+    "backdrop": "https://ahsansheikh12aa-cmyk.github.io/movie-files/media/bhogi-banner.jpg",
+    "runtime": "2h 34min"
+  },
+  {
     "id": "prahaar-the-untold-story-of-ujjwal-nikam",
     "type": "movie",
     "title": "Prahaar: The Untold Story of Ujjwal Nikam",
