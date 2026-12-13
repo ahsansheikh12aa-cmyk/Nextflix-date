@@ -1,5 +1,20 @@
 [
   {
+    "id": "krishnamma",
+    "type": "movie",
+    "title": "Krishnamma",
+    "description": "Satyadev Kancharana, Laxman Meesala, Krishna Burugula, Athira Raj, Archana Iyer, Raghu Kunche, Nanda Gopal, Tarak Ponnappa",
+    "poster": "https://ahsansheikh12aa-cmyk.github.io/movie-files/media/krishnamma-poster.jpg",
+    "video": "https://github.com/ahsansheikh12aa-cmyk/Nextflix-date/releases/download/B28/FilmyFly.CA.Krishnamma.2024.Hindi.+.Telugu.Dual.Audio.UnCut.South.Movie.HEVC.480p.ESub.mkv",
+    "category": "South Indian",
+    "year": "2026",
+    "license": "",
+    "source": "",
+    "featured": true,
+    "backdrop": "https://ahsansheikh12aa-cmyk.github.io/movie-files/media/krishnamma-banner.jpg",
+    "runtime": "2h 10min"
+  },
+  {
     "id": "bhogi",
     "type": "movie",
     "title": "Bhogi",
