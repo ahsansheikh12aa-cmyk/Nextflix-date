@@ -1,5 +1,20 @@
 [
   {
+    "id": "paw-patrol-the-dino-movie",
+    "type": "movie",
+    "title": "PAW Patrol: The Dino Movie",
+    "description": "The Paw Patrol lands on a mysterious dinosaur island after a storm, where they meet Rex, a stranded pup. When Humdinger's reckless mining triggers a volcano, the team faces their biggest rescue mission yet to save the island.",
+    "poster": "https://ahsansheikh12aa-cmyk.github.io/movie-files/media/paw-patrol-the-dino-movie-poster.jpg",
+    "video": "https://github.com/ahsansheikh12aa-cmyk/Nextflix-date/releases/download/B32/FilmyFly.CA.PAW.Patrol.-.The.Dino.Movie.2026.Hindi.+.English.Dual.Audio.Animation.Movie.HEVC.480p.ESub.mkv",
+    "category": "Animation",
+    "year": "2026",
+    "license": "",
+    "source": "",
+    "featured": true,
+    "backdrop": "https://ahsansheikh12aa-cmyk.github.io/movie-files/media/paw-patrol-the-dino-movie-banner.jpg",
+    "runtime": "2h 15m"
+  },
+  {
     "id": "chor-nikal-ke-bhaga-2",
     "type": "movie",
     "title": "Chor Nikal Ke Bhaga 2",
