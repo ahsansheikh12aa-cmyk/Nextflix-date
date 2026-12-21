@@ -23,9 +23,9 @@
     "video": "https://github.com/ahsansheikh12aa-cmyk/Nextflix-date/releases/download/B32/FilmyFly.CA.PAW.Patrol.-.The.Dino.Movie.2026.Hindi.+.English.Dual.Audio.Animation.Movie.HEVC.480p.ESub.mkv",
     "category": "Animation",
     "year": "2026",
-    "license": "",
+    "license": "My own movie",
     "source": "",
-    "featured": true,
+    "featured": false,
     "backdrop": "https://ahsansheikh12aa-cmyk.github.io/movie-files/media/paw-patrol-the-dino-movie-banner.jpg",
     "runtime": "2h 15m"
   },
