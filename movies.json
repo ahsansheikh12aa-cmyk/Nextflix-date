@@ -1,5 +1,20 @@
 [
   {
+    "id": "chor-nikal-ke-bhaga-2",
+    "type": "movie",
+    "title": "Chor Nikal Ke Bhaga 2",
+    "description": "Yami Gautam Dhar, Sunny Kaushal, Shreyaa Chaudhry, Sharad Kelkar, Indraneil Sengupta, Shruti Pandey, Mark Bennington",
+    "poster": "https://ahsansheikh12aa-cmyk.github.io/movie-files/media/chor-nikal-ke-bhaga-2-poster.jpg",
+    "video": "https://github.com/ahsansheikh12aa-cmyk/Nextflix-date/releases/download/B31/FilmyFly.CA.Chor.Nikal.Ke.Bhaga.2.2026.Bollywood.Hindi.Movie.HEVC.480p.ESub.mkv",
+    "category": "Bollywood",
+    "year": "2026",
+    "license": "",
+    "source": "",
+    "featured": true,
+    "backdrop": "https://ahsansheikh12aa-cmyk.github.io/movie-files/media/chor-nikal-ke-bhaga-2-banner.jpg",
+    "runtime": "2h 25m m"
+  },
+  {
     "id": "itllu-arjuna",
     "type": "movie",
     "title": "Itllu Arjuna",
