@@ -1,5 +1,20 @@
 [
   {
+    "id": "dune-part-three",
+    "type": "movie",
+    "title": "Dune: Part Three",
+    "description": "",
+    "poster": "https://ahsansheikh12aa-cmyk.github.io/movie-files/media/dune-part-three-poster.jpg",
+    "video": "https://github.com/ahsansheikh12aa-cmyk/Nextflix-date/releases/download/B34/FilmyFly.CA.Dune.-.Part.Three.2026.Hindi.Dubbed.Hollywood.Movie.HQCam.480p.HEVC.mkv",
+    "category": "Hollywood",
+    "year": "2026",
+    "license": "",
+    "source": "",
+    "featured": true,
+    "backdrop": "https://ahsansheikh12aa-cmyk.github.io/movie-files/media/dune-part-three-banner.jpg",
+    "runtime": "2h 32m"
+  },
+  {
     "id": "toy-story-5",
     "type": "movie",
     "title": "Toy story 5",
