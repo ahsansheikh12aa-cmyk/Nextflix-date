@@ -1,5 +1,31 @@
 [
   {
+    "id": "sacredjewels01",
+    "type": "series",
+    "title": "Sacred.Jewel.S01",
+    "description": "Set in the year 1258 during the Goryeo Dynasty, as a 30-year war with the Mongols nears defeat, a convoy sets out on a perilous mission to recover the sacred national relic, the Avalokitesva...",
+    "poster": "https://ahsansheikh12aa-cmyk.github.io/movie-files/media/sacredjewels01-poster.jpg",
+    "video": "https://github.com/ahsansheikh12aa-cmyk/Nextflix-date/releases/download/B37/Sacred.Jewel.S01E01.480p.mkv",
+    "category": "Series",
+    "year": "2026",
+    "license": "",
+    "source": "",
+    "featured": true,
+    "episodes": [
+      {
+        "episode": 1,
+        "title": "Episode 1",
+        "video": "https://github.com/ahsansheikh12aa-cmyk/Nextflix-date/releases/download/B37/Sacred.Jewel.S01E01.480p.mkv"
+      },
+      {
+        "episode": 2,
+        "title": "Episode 2",
+        "video": "https://github.com/ahsansheikh12aa-cmyk/Nextflix-date/releases/download/B37/Sacred.Jewel.S01E02.480p.mkv"
+      }
+    ],
+    "backdrop": "https://ahsansheikh12aa-cmyk.github.io/movie-files/media/sacredjewels01-banner.jpg"
+  },
+  {
     "id": "bandaa-singh-chaudhary",
     "type": "movie",
     "title": "Bandaa Singh Chaudhary",
