@@ -1,5 +1,20 @@
 [
   {
+    "id": "infiltrate",
+    "type": "movie",
+    "title": "Infiltrate",
+    "description": "A mysterious voice compels an ordinary woman to delve into the dark underbelly of organized crime, determined to rescue her kidnapped husband from its clutches.",
+    "poster": "https://ahsansheikh12aa-cmyk.github.io/movie-files/media/infiltrate-poster.jpg",
+    "video": "https://github.com/ahsansheikh12aa-cmyk/Nextflix-date/releases/download/B35/FilmyFly.CA.Infiltrate.2026.Hindi.+.English.Dual.Audio.Hollywood.Movie.HEVC.480p.ESub.mkv",
+    "category": "Hollywood",
+    "year": "2026",
+    "license": "",
+    "source": "",
+    "featured": true,
+    "backdrop": "https://ahsansheikh12aa-cmyk.github.io/movie-files/media/infiltrate-banner.jpg",
+    "runtime": "2h 25m"
+  },
+  {
     "id": "dune-part-three",
     "type": "movie",
     "title": "Dune: Part Three",
