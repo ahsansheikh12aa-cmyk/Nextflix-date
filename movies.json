@@ -1,5 +1,20 @@
 [
   {
+    "id": "bandaa-singh-chaudhary",
+    "type": "movie",
+    "title": "Bandaa Singh Chaudhary",
+    "description": "Bandaa Singh Chaudhary is a Hindi action and drama film released on 25 October 2024. Directed by Abhishek Saxena, it stars Arshad Warsi and Meher Vij.",
+    "poster": "https://ahsansheikh12aa-cmyk.github.io/movie-files/media/bandaa-singh-chaudhary-poster.jpg",
+    "video": "https://github.com/ahsansheikh12aa-cmyk/Nextflix-date/releases/download/B36/FilmyFly.CA.Bandaa.Singh.Chaudhary.2026.Bollywood.Hindi.Movie.HEVC.480p.ESub.mkv",
+    "category": "Bollywood",
+    "year": "2024",
+    "license": "",
+    "source": "",
+    "featured": true,
+    "backdrop": "https://ahsansheikh12aa-cmyk.github.io/movie-files/media/bandaa-singh-chaudhary-banner.jpg",
+    "runtime": "2h 32m"
+  },
+  {
     "id": "infiltrate",
     "type": "movie",
     "title": "Infiltrate",
